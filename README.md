@@ -64,4 +64,5 @@ Her work focuses on practical AI implementation in the public sector, with an em
 ---
 
 *AI-Assisted. Human Approved. Powered by NLP.*
+
 *This project was developed with the assistance of Claude (Anthropic) and Google NotebookLM. All ideas, direction, and final approval are the author's own.*
